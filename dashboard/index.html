@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Launch Radar — pre-token protocols ranked by implied value</title>
+<meta name="description" content="A token launch radar: protocols that record no token yet, ranked by an implied value derived from the snapshot's own figures, each with a farm plan.">
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="brand">
+    <svg class="brand-mark" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="18" fill="none" stroke="currentColor" stroke-width="1.5" opacity=".45"/><circle cx="20" cy="20" r="11" fill="none" stroke="currentColor" stroke-width="1.5" opacity=".65"/><circle cx="20" cy="20" r="4" fill="currentColor"/><path d="M20 20 L33 9" stroke="currentColor" stroke-width="2"/></svg>
+    <div>
+      <p class="brand-name">LAUNCH RADAR</p>
+      <p class="brand-sub">token-radar-01 · pre-token protocols, ranked by implied value</p>
+    </div>
+  </div>
+  <nav class="tabs" aria-label="Views">
+    <button type="button" data-nav="board" class="tab is-active">Board</button>
+    <button type="button" data-nav="live" class="tab">Already trading</button>
+    <button type="button" data-nav="model" class="tab">How it is priced</button>
+  </nav>
+  <p class="snapshot-tag" id="snapshot-tag">snapshot …</p>
+</header>
+<main id="app" aria-busy="true"></main>
+<footer class="foot">
+  <p>Every figure on this page is computed from the sealed snapshot named above — DefiLlama data fetched once by the house. A protocol here <em>records no token</em> in that snapshot; that is not proof it has none. An implied value is this model's claim about what a launch could be worth if the protocol's record stayed as it is, never a prediction that a token will be issued. Farm plans are checklists, not financial advice: positions can lose money, and airdrops are never owed.</p>
+</footer>
+<script src="../data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
